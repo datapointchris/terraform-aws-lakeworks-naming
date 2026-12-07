@@ -38,5 +38,5 @@ what it measures and why a failure only warns.
 terraform test
 ```
 
-README § "A change here changes the standard for every caller" lists what the runs assert. A new
-name or a new validation gets a case in the same change.
+Each run in `tests/naming.tftest.hcl` is named for what it asserts. A new name or a new validation
+gets a case in the same change.
