@@ -251,8 +251,9 @@ a validation adds its case to `tests/naming.tftest.hcl`.
 
 ## Inputs and outputs are generated from the module's declarations
 
-terraform-docs writes this section from `variables.tf` and `outputs.tf` on every commit, and CI
-fails when it is out of date.
+The terraform-docs commit hook writes this section from the module's `.tf` files when a commit
+changes a Terraform file. An edit to this section alone is not checked, so change the declaration
+instead.
 
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
