@@ -303,7 +303,7 @@ No resources.
 | prefix | Environment prefix, for names this module does not construct. |
 | raw\_prefix | Where an ingestion job lands bytes. Iceberg never writes here. |
 | schedule | n/a |
-| scope | Environment + domain + pipeline, the stem every resource name shares. |
+| scope | Environment + domain, plus the pipeline when one is given. The stem of the Glue job, Lambda function, state machine, schedule and IAM role names. |
 | state\_machine | n/a |
 | tags | The six mandatory tags plus any extras. Applied at the provider's default\_tags so a resource cannot forget them. |
 | task\_role | The identity the job's own code assumes. |

@@ -9,7 +9,7 @@ output "prefix" {
 }
 
 output "scope" {
-  description = "Environment + domain + pipeline, the stem every resource name shares."
+  description = "Environment + domain, plus the pipeline when one is given. The stem of the Glue job, Lambda function, state machine, schedule and IAM role names."
   value       = local.scope
 }
 
