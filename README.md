@@ -118,8 +118,8 @@ provider. That is not a cycle, because `tags` never reads `account_id`. A provid
 ## Three inputs are required, and a value outside the standard fails the plan
 
 `env`, `domain` and `account_id` are required. The generated inputs table at the end of this page
-gives every input's default. Each input's `validation` block in `variables.tf` states what it
-accepts.
+gives every input's default. Every input except `owner` has a `validation` block in `variables.tf`
+that states what it accepts. `owner` takes any string, and nothing checks it.
 
 An optional input left empty changes the names and tags this way:
 
